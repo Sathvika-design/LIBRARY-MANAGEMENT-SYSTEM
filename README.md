@@ -1,8 +1,8 @@
 LIBRARY MANAGEMENT SYSTEM
 A spring Boot application for managing books, records, and students details.
-This project demonstrates the use of Sprinf Boot, REst ApIs, Maven and Hibernate.
+This project demonstrates the use of Spring Boot, REST, APIs, Maven and Hibernate.
 Features
-Creatio
+Creation
 Upation
-Deletion of the details.
+Deletion of the student details.
 
